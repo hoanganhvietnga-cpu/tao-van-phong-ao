@@ -1,0 +1,6 @@
+du-lieu/
+khong-gian/
+*.pem
+*.log
+*.app/
+.DS_Store
